@@ -2,33 +2,30 @@
 
 **Open, portable, human-directed filmmaking — from creative ideas to production workflows.**
 
-Universal AI Film is an open-source ecosystem built around two independent, complementary projects: an AI filmmaking direction library and an optional visual film-planning workspace. Our goal is to help creators plan, review, and eventually produce films with clear creative control, portable project data, and optional production tools.
+Universal AI Film is an ecosystem built around three independent, complementary projects: a public filmmaking skills library, a planned agentic orchestration engine and an optional visual film-planning workspace. Our goal is to help creators plan, review, and eventually produce films with clear creative control, portable project data, and optional production tools.
 
 ## Our projects
 
 | Project | What it does | Current status |
 | --- | --- | --- |
-| [🎬 Universal AI Film Director](https://github.com/universal-ai-film/universal-ai-film-director) | Seven portable agent skills: one Director and six specialists for story, visual direction, cinematography, video production planning, sound and continuity/QA. Project Bible, approval-safe revisions, portable contracts and budget-aware planning. | **V2.6.0 released.** V2.7 is the proposed comprehensive testing milestone. Independent end-to-end agent and real-media quality remain subject to evidence. |
+| [🎬 Universal AI Film Director](https://github.com/universal-ai-film/universal-ai-film-director) | Seven portable agent skills: one Director and six specialists for story, visual direction, cinematography, video production planning, sound and continuity/QA. Project Bible, approval-safe revisions, portable contracts and budget-aware planning. | **V2.7.0 released.** V3 focuses on portable filmmaking skills and live-action assistance. Independent end-to-end agent and real-media quality remain subject to evidence. |
+| 🤖 Universal AI Film Agent | Independent agentic orchestration engine using Java 25, Spring Boot and DDD; planned reuse of versioned Director skills, controlled tools, state and human approval. | **Private / planning.** No runnable engine or release yet. |
 | [🎞️ Universal AI Film Studio](https://github.com/universal-ai-film/universal-ai-film-studio) | Planned accessible, local-first Angular workspace for Project Bible inspection, storyboards, shot timing, references, approvals and future production handoffs. | **Planning / S0–S6 roadmap.** No runnable application or published Studio release yet. The repository may not be publicly accessible during early development. |
 
-**Use Director without Studio.** Studio is optional and will consume versioned, validated Director contracts rather than copying the skills. Neither product requires a paid AI provider as part of its core vision.
+**Use Director independently.** Agent and Studio are optional products; both are intended to consume versioned Director contracts without copying the skills. No mandatory paid provider is part of the core vision.
 
 ## How the ecosystem fits together
 
-```text
+ ```text
              Filmmaker / creator
                      |
-        +------------+------------+
-        |                         |
-   Film Director             Film Studio
-   Creative reasoning        Visual planning & review
-   Seven agent skills        Local project workspace
-   Portable contracts        Accessible Angular UI
-        |                         |
-        +---- Versioned contracts-+
-                     |
-       Optional future production adapters
-       Manual/local tools or approved providers
+       +-------------+-------------+
+       |             |             |
+    Director       Agent         Studio
+    Public skills  Orchestration Visual workspace
+    Contracts      Java / DDD    Human review
+       |             |             |
+       +------ Versioned contracts-+
 ```
 
 ### Shared integration milestones (proposed)
@@ -44,6 +41,8 @@ Universal AI Film is an open-source ecosystem built around two independent, comp
 
 These are **future coordination goals**, not claims of implemented Studio integration, autonomous media generation or released provider adapters. Each project maintains its own releases and acceptance evidence.
 
+Agent owns future autonomous execution; Director retains its portable supporting runtime and canonical filmmaking knowledge. Studio owns visual interaction. Integration is planned, not implemented.
+
 ## Principles
 
 - **Creator control:** consequential creative changes, provider operations, spending and publication require explicit approval.
@@ -55,7 +54,7 @@ These are **future coordination goals**, not claims of implemented Studio integr
 
 ## Roadmaps and getting involved
 
-- [Director roadmap](https://github.com/universal-ai-film/universal-ai-film-director/blob/main/docs/ROADMAP.md) — V2.7 validation, proposed V3 production/live-action direction and longer-term research.
+- [Director roadmap](https://github.com/universal-ai-film/universal-ai-film-director/blob/main/docs/ROADMAP.md) — V2.7 validation, proposed V3 portable skills/live-action direction and longer-term research.
 - [Studio roadmap](https://github.com/universal-ai-film/universal-ai-film-studio/blob/main/docs/ROADMAP.md) — S0–S6 MVP and proposed post-MVP visual production capabilities.
 - [Get started with Director](https://github.com/universal-ai-film/universal-ai-film-director#-get-started) — plan a film with compatible agent skills.
 
