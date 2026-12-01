@@ -1,6 +1,6 @@
-# 🎬 Universal AI Film
+<h1 align="center">🎬 Universal AI Film</h1>
 
-**One intelligence. Every filmmaking workflow.**
+<p align="center"><strong>One intelligence. Every filmmaking workflow.</strong></p>
 
 An open, local-first, provider-independent ecosystem for AI-generated, live-action and hybrid filmmaking. AI assists creative decisions and production; it need not generate every asset.
 
@@ -53,14 +53,37 @@ Director owns cinematic knowledge, Project Bible, continuity and creative propos
 
 Personal deployment requires no mandatory PostgreSQL, Docker, Maven, account or paid provider. Agent evaluates embedded storage and packaged CLI in 0.6; PostgreSQL remains optional server infrastructure. Provider credentials remain outside projects; subscriptions are usable only through officially permitted integrations. Creative approval, tool grants, spending, uploads and publication are distinct permissions. Human tasks may wait durably without active LLM calls. Preserve locks, revision lineage, rights and consent.
 
-## Roadmaps and getting involved
+## 🗺️ Unified ecosystem roadmap
 
-### What to do next — maintainer and agent handoff
+One ordered development roadmap across all four projects. Each step corresponds to a work package in the [execution plan](https://github.com/universal-ai-film/.github/blob/main/EXECUTION-PLAN.md), which owns detailed dependencies, acceptance criteria and progress evidence.
 
-1. Agent 0.6: verify 0.5.0 acceptance, review ADR-003, propose embedded storage parity and CLI/distribution ADR. Then scoped implementation PRs after approval.
-2. Director 2.9: verify 2.8.0 and Contracts 1.0.0 pins; audit seven skills and consumer feedback, propose adaptive planning and continuity regression fixtures. Preserve standalone npm/npx/ZIP.
-3. Contracts: verify Maven/npm 1.0.0; inventory existing schemas and propose backward-compatible production profiles and portable project RFC. No speculative version bump.
-4. Studio: S0 review only; choose minimal accessible Angular architecture and read-only consumer fixtures before S1 authorization.
+**Current baseline:** Contracts V1.0.0 · Director V2.8.0 · Agent V0.5.0 · Studio not started.
+
+**Start now:** EP-01 — Agent V0.6 architecture review. Independent Director, Contracts and Studio research may overlap only as permitted by the execution plan; the order below is the default delivery sequence, not a strict dependency chain.
+
+| Step | Project | Deliverable | Status |
+| --- | --- | --- | --- |
+| EP-01 | Agent | V0.6 architecture review: SQLite vs H2, Spring Data JDBC dialect/migrations, locking, crash recovery, CLI and packaging alternatives | **Next — review** |
+| EP-02 | Agent | Embedded persistence adapter and migrations | Planned |
+| EP-03 | Agent | CLI and local workspace/configuration | Planned |
+| EP-04 | Agent | Pinned skill installation and diagnostics | Planned |
+| EP-05 | Agent | Packaged 0.6 acceptance | Planned |
+| EP-06 | Director | 2.9 read-only skill audit and acceptance design | Planned |
+| EP-07 | Director | 2.9 adaptive planning and scoped revision improvements | Planned |
+| EP-08 | Contracts | 1.0.0 distribution verification and production-profile RFC | Planned |
+| EP-09 | Contracts | Implement approved minimal profile schemas and consumer fixtures | Planned |
+| EP-10 | Director | V3 production-profile planning and portable handoff | Planned |
+| EP-11 | Agent | 0.7 live LLM and controlled tool integration | Planned |
+| EP-12 | Contracts | Portable project, asset lineage and task/event interoperability RFC and minimal schemas | Planned |
+| EP-13 | Agent | 0.8 deterministic dependency execution, human wait/resume, media adapters, budgets and TUI | Planned |
+| EP-14 | Studio | S0 architecture and read-only consumer design | Planned |
+| EP-15 | Studio | S1–S6 planning MVP | Planned |
+| EP-16 | Director | V3.x live-action planning and post-production guidance | Planned |
+| EP-17 | Agent + Studio | 0.9 versioned API/events and production UI | Planned |
+| EP-18 | Studio + Agent | Timeline, composition and hybrid workflow | Planned |
+| EP-19 | All | Integrated acceptance and stable release decisions | Planned |
+
+### Individual technical roadmaps
 
 Read [Agent roadmap](https://github.com/universal-ai-film/universal-ai-film-agent/blob/main/docs/ROADMAP.md), [Director roadmap](https://github.com/universal-ai-film/universal-ai-film-director/blob/main/docs/ROADMAP.md), [Contracts roadmap](https://github.com/universal-ai-film/universal-ai-film-contracts/blob/main/docs/ROADMAP.md), and [Studio roadmap](https://github.com/universal-ai-film/universal-ai-film-studio/blob/main/docs/ROADMAP.md). Each is authoritative for its release train.
 
