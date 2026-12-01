@@ -1,67 +1,70 @@
-# 🎬 Universal AI Film
+# Universal AI Film
 
-**Open, portable, human-directed filmmaking — from creative ideas to production workflows.**
+**One intelligence. Every filmmaking workflow.**
 
-Universal AI Film is an ecosystem built around four independent, complementary projects: shared interoperability contracts, a public filmmaking skills library, an agentic orchestration engine and an optional visual film-planning workspace. Our goal is to help creators plan, review, and eventually produce films with clear creative control, portable project data, and optional production tools.
+An open, local-first, provider-independent ecosystem for AI-generated, live-action and hybrid filmmaking. AI assists creative decisions and production; it need not generate every asset.
 
-## Our projects
+## Start here
 
-| Project | What it does | Current status |
-| --- | --- | --- |
-| [📐 Universal AI Film Contracts](https://github.com/universal-ai-film/universal-ai-film-contracts) | Canonical JSON schemas, skill package specification and versioned distribution. | **V1.0.0 Maven Central publication confirmed by maintainer; independent remote verification pending.** |
-| [🎬 Universal AI Film Director](https://github.com/universal-ai-film/universal-ai-film-director) | Seven portable agent skills: one Director and six specialists for story, visual direction, cinematography, video production planning, sound and continuity/QA. Project Bible, approval-safe revisions, portable contracts and budget-aware planning. | **V2.7.0 released.** V2.8 targets Contracts adoption, skill improvements and a resource-only Maven Skills JAR; V3 focuses on portable filmmaking skills and live-action assistance. Independent end-to-end agent and real-media quality remain subject to evidence. |
-| 🤖 Universal AI Film Agent | Independent agentic orchestration engine using Java 25, Spring Boot and DDD; planned reuse of versioned Director skills, controlled tools, state and human approval. | **Private / V0.2.0 released (owner confirmed).** Bounded mock agent runtime; V0.3 targets pinned Contracts and Director V2.8 Skills Maven dependencies. |
-| [🎞️ Universal AI Film Studio](https://github.com/universal-ai-film/universal-ai-film-studio) | Planned accessible, local-first Angular workspace for Project Bible inspection, storyboards, shot timing, references, approvals and future production handoffs. | **Planning / S0–S6 roadmap.** No runnable application or published Studio release yet. The repository may not be publicly accessible during early development. |
+| Project | Responsibility | Baseline (owner-confirmed, 2026-12-01) | Next |
+| --- | --- | --- | --- |
+| [Contracts](https://github.com/universal-ai-film/universal-ai-film-contracts) | Canonical interoperability specifications | 1.0.0 | Verify distribution; production-profile RFC |
+| [Director](https://github.com/universal-ai-film/universal-ai-film-director) | Seven portable filmmaking skills | 2.8.0 | 2.9 skill quality and adaptive planning |
+| [Agent](https://github.com/universal-ai-film/universal-ai-film-agent) | Generic Java execution runtime | 0.5.0 | 0.6 local-first CLI and installation |
+| [Studio](https://github.com/universal-ai-film/universal-ai-film-studio) | Accessible visual workspace | Not started | S0 architecture review |
 
-**Use Director independently.** Agent and Studio are optional products; both are intended to consume versioned Contracts releases without copying the skills. No mandatory paid provider is part of the core vision.
+Release baselines are owner-confirmed; exact tags, artifact checksums and acceptance evidence must be verified before implementation. Private repositories may require access. No integrated production or Studio release is claimed.
 
-## How the ecosystem fits together
+**Creators:** [start with Director](https://github.com/universal-ai-film/universal-ai-film-director#-get-started), independently of Agent and Studio. Follow its supported installation instructions. Agent local installer and Studio are future deliverables.
 
- ```text
-             Filmmaker / creator
-                     |
-       +-------------+-------------+
-       |             |             |
-    Director       Agent         Studio
-    Public skills  Orchestration Visual workspace
-    Knowledge      Java / DDD    Human review
-       |             |             |
-       +------ Versioned contracts-+
-                     |
-              Contracts repository
-```
+**Contributors and coding agents:** read the relevant canonical roadmap and development/architecture documents before making changes. Verify latest main, open PRs, release evidence and pinned dependencies. Start with the next scoped review below; do not implement later milestones automatically.
 
-### Shared integration milestones (proposed)
+## Production profiles
 
-| Gate | Creator outcome |
+| Mode | Workflow |
 | --- | --- |
-| **E1 — Contract compatibility** | Consumers validate pinned Contracts releases and Studio safely reads compatible project snapshots. |
-| **E2 — Portable project packages** | Projects, revisions and asset provenance can be transferred and recovered. |
-| **E3 — Human-approved handoffs** | Creators review and authorize scoped Director proposals. |
-| **E4 — Controlled production** | Optional adapters execute only explicitly authorized jobs and budgets. |
-| **E5 — Assembly and QA** | Approved assets can be assembled and evaluated against production criteria. |
-| **E6 — AI/live-action interoperability** | Future workflows can coordinate AI-generated, filmed and hybrid projects. |
+| AI-generated | Plan, generate media, review, assemble |
+| Live-action | Plan, script breakdown, cast/crew, locations, schedule, shoot, ingest and edit |
+| Hybrid | Combine filmed, generated and composited assets |
 
-These are **future coordination goals**, not claims of implemented Studio integration, autonomous media generation or released provider adapters. Each project maintains its own releases and acceptance evidence.
+Production type (short, feature, documentary, series, commercial, music video), visual medium (live-action imagery, 2D/3D animation, stop motion), autonomy (copilot, assisted, bounded autonomous), budget, output and deployment are independent dimensions. Project-level profiles guide workflow selection; shot-level methods and asset origins can differ. One project model and shared creative intelligence, not three separate applications.
 
-Contracts owns canonical interchange schemas and package specifications; Director bundles verified standalone copies. Agent owns future autonomous execution; Director retains its portable supporting runtime and canonical filmmaking knowledge. Studio owns visual interaction. Director retains standalone GitHub/Skills CLI installation; its planned Maven Skills JAR serves Java consumers. Contracts npm publication is deferred until Studio needs it. Consumer integration is planned, not implemented.
+## Architecture and ownership
 
-## Principles
+Director owns cinematic knowledge, Project Bible, continuity and creative proposals; its seven skills remain portable via native skills installation. Agent owns generic reasoning, deterministic policy and execution, durable AI/human/software tasks, provider adapters and budgets. Studio owns visual interaction and accessible local planning; it does not duplicate execution authority. Contracts owns versioned interchange schemas, not internal runtime entities. All consumers pin immutable compatible versions. No fifth repository or microservices without demonstrated need.
 
-- **Creator control:** consequential creative changes, provider operations, spending and publication require explicit approval.
-- **Free/local-first:** support manual, offline or local workflows; paid services remain optional.
-- **Portable and provider-neutral:** avoid mandatory dependence on one agent host or media provider.
-- **Reliable and honest:** distinguish deterministic tests from independent users, real host execution and inspected media quality.
-- **Accessible and private:** prioritize usable interfaces, recoverable local project data, consent and rights-aware media handling.
-- **Independent products:** each repository owns one canonical roadmap; shared contracts connect them.
+Personal deployment requires no mandatory PostgreSQL, Docker, Maven, account or paid provider. Agent evaluates embedded storage and packaged CLI in 0.6; PostgreSQL remains optional server infrastructure. Provider credentials remain outside projects; subscriptions are usable only through officially permitted integrations. Creative approval, tool grants, spending, uploads and publication are distinct permissions. Human tasks may wait durably without active LLM calls. Preserve locks, revision lineage, rights and consent.
 
-## Roadmaps and getting involved
+## What to do next — maintainer and agent handoff
 
-- [Contracts roadmap](https://github.com/universal-ai-film/universal-ai-film-contracts/blob/main/docs/ROADMAP.md) — initial distribution and coordinated consumer adoption.
-- [Director roadmap](https://github.com/universal-ai-film/universal-ai-film-director/blob/main/docs/ROADMAP.md) — V2.8 Contracts adoption and skill quality, proposed V3 portable skills/live-action direction and longer-term research.
-- [Studio roadmap](https://github.com/universal-ai-film/universal-ai-film-studio/blob/main/docs/ROADMAP.md) — S0–S6 MVP and proposed post-MVP visual production capabilities.
-- [Get started with Director](https://github.com/universal-ai-film/universal-ai-film-director#-get-started) — plan a film with compatible agent skills.
+1. Agent 0.6: verify 0.5.0 acceptance, review ADR-003, propose embedded storage parity and CLI/distribution ADR. Then scoped implementation PRs after approval.
+2. Director 2.9: verify 2.8.0 and Contracts 1.0.0 pins; audit seven skills and consumer feedback, propose adaptive planning and continuity regression fixtures. Preserve standalone npm/npx/ZIP.
+3. Contracts: verify Maven/npm 1.0.0; inventory existing schemas and propose backward-compatible production profiles and portable project RFC. No speculative version bump.
+4. Studio: S0 review only; choose minimal accessible Angular architecture and read-only consumer fixtures before S1 authorization.
 
-Feedback, reproducible test reports and contributions are welcome through the respective project repositories. Roadmap milestones and target dates are proposals until separately accepted and released.
+Read [Agent roadmap](https://github.com/universal-ai-film/universal-ai-film-agent/blob/main/docs/ROADMAP.md), [Director roadmap](https://github.com/universal-ai-film/universal-ai-film-director/blob/main/docs/ROADMAP.md), [Contracts roadmap](https://github.com/universal-ai-film/universal-ai-film-contracts/blob/main/docs/ROADMAP.md), and [Studio roadmap](https://github.com/universal-ai-film/universal-ai-film-studio/blob/main/docs/ROADMAP.md). Each is authoritative for its release train.
 
-**Plan thoughtfully. Create responsibly. Keep creative control.**
+## Shared delivery gates
+
+| Gate | Outcome |
+| --- | --- |
+| E1 | Pinned contract compatibility and negative fixtures |
+| E2 | Portable project packages, recovery, production profiles and asset provenance |
+| E3 | Human-approved scoped revisions and handoffs |
+| E4 | Controlled AI, human and software execution, capability registry, budgets and recovery |
+| E5 | Rights-cleared playable film, assembly and inspected QA |
+| E6 | Live-action and hybrid interoperability with real-world human review |
+
+Sequence: finish foundations; local Agent 0.6; real LLMs and Director skills; first AI short film; live-action copilot and recorded footage; hybrid production; unified Studio and independent acceptance. Studio S0–S6 planning MVP may proceed independently. Do not delay the first vertical slice for professional collaboration, distributed workers or advanced compositing.
+
+## Competitive research and acceptance
+
+Study VideoAgents (workflow specialization), Renku (local-first), OpenMontage (production and costs), OpenFilm (portable representation), WaooWaoo (asset lifecycle) and Crayotter (dependency scheduling). These are research leads, not verified superiority claims. Record exact revisions, licenses, actual runs and limitations before adopting ideas. Evaluate Agent Skills, MCP, Fountain/FDX, OpenTimelineIO, C2PA and OpenUSD only as needed.
+
+Benchmark the robot-and-flower scenario, The Last Light and rights-cleared live-action/hybrid fixtures. Target installation under five minutes, zero mandatory external services in personal mode, zero unauthorized execution/spend, checkpoint recovery, preserved unaffected approved assets, portable export/import and independent creative quality/usability. Targets are not measured results. The Last Light Production GO remains HOLD.
+
+## Governance
+
+PR-only protected main, independent SemVer, pinned compatibility, ADRs for architecture and RFCs for shared contracts. Preserve historical evidence and distinguish deterministic tests, owner-operated trials, independent host/user tests and inspected media. Review exact-SHA CI, full diff, security and limitations. No merge, tag, release, paid operation or publication without separate owner approval. Roadmap approval is not implementation authorization.
+
+**From imagination to cinema, any production method.**
