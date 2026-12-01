@@ -6,6 +6,8 @@ An open, local-first, provider-independent ecosystem for AI-generated, live-acti
 
 ## Start here
 
+**Maintainers and coding agents:** [Execution plan — start with EP-01](../EXECUTION-PLAN.md). This is the ordered work queue, with dependencies, acceptance gates and the first Codex handoff.
+
 | Project | Responsibility | Baseline (owner-confirmed, 2026-12-01) | Next |
 | --- | --- | --- | --- |
 | [Contracts](https://github.com/universal-ai-film/universal-ai-film-contracts) | Canonical interoperability specifications | 1.0.0 | Verify distribution; production-profile RFC |
