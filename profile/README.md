@@ -1,6 +1,6 @@
-# 🎬 Universal AI Film
+<h1 align="center">🎬 Universal AI Film</h1>
 
-**One intelligence. Every filmmaking workflow.**
+<p align="center"><strong>One intelligence. Every filmmaking workflow.</strong></p>
 
 An open, local-first, provider-independent ecosystem for AI-generated, live-action and hybrid filmmaking. AI assists creative decisions and production; it need not generate every asset.
 
