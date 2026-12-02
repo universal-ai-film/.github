@@ -49,7 +49,7 @@ Production type (short, feature, documentary, series, commercial, music video), 
 
 ### Architecture and ownership
 
-Director owns cinematic knowledge, Project Bible, continuity and creative proposals; its seven skills remain portable via native skills installation. Agent owns generic reasoning, deterministic policy and execution, durable AI/human/software tasks, provider adapters and budgets. Studio owns visual interaction and accessible local planning; it does not duplicate execution authority. Contracts owns versioned interchange schemas, not internal runtime entities. All consumers pin immutable compatible versions. No fifth repository or microservices without demonstrated need.
+Director owns cinematic knowledge, Project Bible, continuity and creative proposals; its seven skills remain portable via native skills installation. Agent owns optional provider-neutral Prompt Intelligence (OFF / REVIEW / AUTO), generic reasoning, deterministic policy and execution, durable AI/human/software tasks, provider adapters and budgets. Studio owns visual interaction and accessible local planning; it does not duplicate execution authority. Contracts owns versioned interchange schemas, not internal runtime entities. All consumers pin immutable compatible versions. No fifth repository or microservices without demonstrated need.
 
 Personal deployment requires no mandatory PostgreSQL, Docker, Maven, account or paid provider. Agent evaluates embedded storage and packaged CLI in 0.6; PostgreSQL remains optional server infrastructure. Provider credentials remain outside projects; subscriptions are usable only through officially permitted integrations. Creative approval, tool grants, spending, uploads and publication are distinct permissions. Human tasks may wait durably without active LLM calls. Preserve locks, revision lineage, rights and consent.
 
@@ -73,7 +73,7 @@ One ordered development roadmap across all four projects. Each step corresponds 
 | EP-08 | Contracts | 1.0.0 distribution verification and production-profile RFC | Planned |
 | EP-09 | Contracts | Implement approved minimal profile schemas and consumer fixtures | Planned |
 | EP-10 | Director | V3 production-profile planning and portable handoff | Planned |
-| EP-11 | Agent | 0.7 live LLM and controlled tool integration | Planned |
+| EP-11 | Agent | 0.7 live LLM, controlled tools and optional Prompt Intelligence | Planned |
 | EP-12 | Contracts | Portable project, asset lineage and task/event interoperability RFC and minimal schemas | Planned |
 | EP-13 | Agent | 0.8 deterministic dependency execution, human wait/resume, media adapters, budgets and TUI | Planned |
 | EP-14 | Studio | S0 architecture and read-only consumer design | Planned |
