@@ -18,7 +18,7 @@ Primary lane: Agent 0.6. Secondary lane: Director 2.9 review, then Contracts res
 | EP-08 | Contracts | 1.0.0 distribution verification and production-profile RFC | Verify published artifacts; EP-06 findings | Compatibility fixtures, independent dimensions, shot-level methods, legacy defaults, no speculative version bump |
 | EP-09 | Contracts | Implement approved minimal profile schemas and consumer fixtures | EP-08 approved | Backward compatibility, negative tests, artifact parity and separately approved release |
 | EP-10 | Director | V3 production-profile planning and portable handoff | EP-07, EP-09 | AI/live-action/hybrid planning fixtures, no execution authority duplication |
-| EP-11 | Agent | 0.7 live LLM and controlled tool integration | EP-05 | Secure BYOK/local endpoint, capability catalogue, structured output, consent and denial tests; approved real Director run |
+| EP-11 | Agent | 0.7 live LLM, controlled tools and optional Prompt Intelligence | EP-05 | Secure BYOK/local endpoint, capability catalogue, structured output, consent and denial tests; prompt enhancement acceptance; approved real Director run |
 | EP-12 | Contracts | Portable project, asset lineage and task/event interoperability RFC and minimal schemas | EP-09, actual consumer needs | Versioned fixtures, migration, rights and no credentials in exports |
 | EP-13 | Agent | 0.8 deterministic dependency execution, human wait/resume, media adapters, budgets and TUI | EP-11, applicable EP-12 contracts | Mock-first failure/recovery, scoped reruns, explicit spending grants, one approved playable AI short film |
 | EP-14 | Studio | S0 architecture and read-only consumer design | Owner approval; baseline fixtures | Accessible Angular design, dependency boundaries, approved S1 scope |
@@ -29,6 +29,10 @@ Primary lane: Agent 0.6. Secondary lane: Director 2.9 review, then Contracts res
 | EP-19 | All | Integrated acceptance and stable release decisions | EP-18 | Independent AI/live-action/hybrid tests, portability, security, cost/recovery, supported scope; individual release approvals |
 
 EP-06, EP-08 and EP-14 research can proceed independently of EP-02–05 when approved; do not block Agent 0.6 on new filmmaking schemas. Split multi-repository packages into separate PRs with pinned upstream artifacts. EP-12 is incremental, not a requirement to standardize every future feature upfront.
+
+### EP-11 — Prompt Intelligence sub-step
+
+After secure provider configuration, structured model output and bounded usage controls are validated, implement the optional generic prompt enhancement use case in a separate scoped Agent PR before real Director planning acceptance. Preserve original intent and input; support OFF (initial default), REVIEW (approve/edit/reject) and opt-in AUTO. Reuse model ports and deterministic authorization; enhancement cannot grant permissions or execute tools. Require bypass, ambiguity, multilingual intent, injection, budget, cancellation, failure and replay fixtures, plus comparative quality/latency/cost evidence. No paid calls without separate approval. See the [Agent canonical roadmap](https://github.com/universal-ai-film/universal-ai-film-agent/blob/main/docs/ROADMAP.md). EP-13 adds interactive terminal review; EP-17 exposes the same capability through Studio. No new repository or shared schema required initially. Existing EP numbering and dependencies remain unchanged.
 
 ## First coding-agent handoff (copy into Codex)
 
