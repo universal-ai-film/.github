@@ -79,9 +79,9 @@ One ordered development roadmap across all four projects. Each step corresponds 
 | EP-14 | Studio | S0 architecture and read-only consumer design | Planned |
 | EP-15 | Studio | S1–S6 planning MVP | Planned |
 | EP-16 | Director | V3.x live-action planning and post-production guidance | Planned |
-| EP-17 | Agent + Studio | 0.9 versioned API/events and production UI | Planned |
-| EP-18 | Studio + Agent | Timeline, composition and hybrid workflow | Planned |
-| EP-19 | All | Integrated acceptance and stable release decisions | Planned |
+| EP-17 | Agent + Studio | 0.9 versioned API/events and production UI (split: Agent interfaces before V1.0; Studio UI after V1.0 and readiness) | Planned |
+| EP-18 | Studio + Agent | Timeline, composition and hybrid workflow (integrated delivery after Agent V1.0) | Planned |
+| EP-19 | All | Independent Agent V1.0 acceptance first; integrated acceptance and other stable release decisions separately | Planned |
 
 ### Individual technical roadmaps
 
@@ -98,7 +98,21 @@ Read [Agent roadmap](https://github.com/universal-ai-film/universal-ai-film-agen
 | E5 | Rights-cleared playable film, assembly and inspected QA |
 | E6 | Live-action and hybrid interoperability with real-world human review |
 
-Sequence: finish foundations; local Agent 0.6; real LLMs and Director skills; first AI short film; live-action copilot and recorded footage; hybrid production; unified Studio and independent acceptance. Studio S0–S6 planning MVP may proceed independently. Do not delay the first vertical slice for professional collaboration, distributed workers or advanced compositing.
+Sequence: finish foundations; local Agent 0.6; real LLMs and Director skills; first AI short film; live-action copilot and recorded footage; hybrid production; independent Agent V1.0 acceptance; unified Studio integration when ready after Agent V1.0. Studio S0–S6 planning MVP may proceed independently. Do not delay the first vertical slice for professional collaboration, distributed workers or advanced compositing.
+
+### Independent Agent V1.0 and post-release roadmap
+
+Agent V1.0 is a standalone CLI/TUI product release, not contingent on Studio readiness, UI delivery or integrated ecosystem acceptance. V0.9 prepares versioned API/events and validates them using consumer fixtures and standalone workflows. Preserve all existing AI/live-action/hybrid acceptance within supported scope. Studio S0–S6 may proceed independently; full integration follows Agent V1.0 when Studio is ready. Existing EP identifiers and deliverables are retained; see the execution plan for split gates.
+
+| Future lane | Additive capabilities |
+| --- | --- |
+| Agent V1.1 candidate | Studio integration when ready, read-only first; no duplicate execution authority |
+| Agent V1.x | Intelligent long-term memory; capability-aware model routing; creative branching and selective adoption; multimodal quality intelligence |
+| Agent V1.x | Budget and production strategy optimization; Skill Creator; adaptive autonomy (manual, assisted, supervised, bounded autonomous); evidence-driven learning with reviewed improvements |
+| Agent V2.0 research | Adaptive multi-agent orchestration only where measured benefits justify complexity |
+| Agent V2.x demand-gated | Collaborative production, role-based review and distributed execution when justified |
+
+These are additive candidates, not fixed release promises or implementation authorization. Agent remains generic; Director owns cinematic knowledge, Contracts owns interoperability and Studio owns visual interaction. Preserve deterministic permissions, budget limits, privacy, provenance, immutable revisions and human review; no silent self-modification. See the [Agent canonical roadmap](https://github.com/universal-ai-film/universal-ai-film-agent/blob/main/docs/ROADMAP.md) for detailed acceptance boundaries. Prioritize after V1.0 based on user feedback and evidence; Studio readiness must not block other independent Agent improvements.
 
 ## Competitive research and acceptance
 
