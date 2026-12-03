@@ -24,15 +24,30 @@ Primary lane: Agent 0.6. Secondary lane: Director 2.9 review, then Contracts res
 | EP-14 | Studio | S0 architecture and read-only consumer design | Owner approval; baseline fixtures | Accessible Angular design, dependency boundaries, approved S1 scope |
 | EP-15 | Studio | S1–S6 planning MVP | EP-14 | Follow existing roadmap gates: import, recovery, storyboard, safe edits, handoff and independent acceptance |
 | EP-16 | Director | V3.x live-action planning and post-production guidance | EP-10 | Script breakdown, crew/equipment/schedule, continuity and human-reviewed handoffs |
-| EP-17 | Agent + Studio | 0.9 versioned API/events and production UI | EP-13, EP-15, applicable EP-12 | Read-only first, approvals, progress, asset review, recorded footage and human-task completion |
-| EP-18 | Studio + Agent | Timeline, composition and hybrid workflow | EP-16, EP-17 | Non-destructive edits, imported/generated assets, export, rights-cleared hybrid fixture |
-| EP-19 | All | Integrated acceptance and stable release decisions | EP-18 | Independent AI/live-action/hybrid tests, portability, security, cost/recovery, supported scope; individual release approvals |
+| EP-17 | Agent + Studio | 0.9 versioned API/events and production UI (split gates below) | Agent: EP-13, applicable EP-12; Studio: Agent V1.0, EP-15, Agent interfaces | Read-only first, approvals, progress, asset review, recorded footage and human-task completion |
+| EP-18 | Studio + Agent | Timeline, composition and hybrid workflow | EP-16, EP-17 Studio integration, Agent V1.0 | Non-destructive edits, imported/generated assets, export, rights-cleared hybrid fixture |
+| EP-19 | All | Independent Agent V1.0 acceptance and integrated stable release decisions (split gates below) | Agent: EP-13, EP-16 applicable handoffs, EP-17 Agent interfaces; integrated: EP-18 | Independent AI/live-action/hybrid tests, portability, security, cost/recovery, supported scope; individual release approvals |
 
 EP-06, EP-08 and EP-14 research can proceed independently of EP-02–05 when approved; do not block Agent 0.6 on new filmmaking schemas. Split multi-repository packages into separate PRs with pinned upstream artifacts. EP-12 is incremental, not a requirement to standardize every future feature upfront.
 
 ### EP-11 — Prompt Intelligence sub-step
 
-After secure provider configuration, structured model output and bounded usage controls are validated, implement the optional generic prompt enhancement use case in a separate scoped Agent PR before real Director planning acceptance. Preserve original intent and input; support OFF (initial default), REVIEW (approve/edit/reject) and opt-in AUTO. Reuse model ports and deterministic authorization; enhancement cannot grant permissions or execute tools. Require bypass, ambiguity, multilingual intent, injection, budget, cancellation, failure and replay fixtures, plus comparative quality/latency/cost evidence. No paid calls without separate approval. See the [Agent canonical roadmap](https://github.com/universal-ai-film/universal-ai-film-agent/blob/main/docs/ROADMAP.md). EP-13 adds interactive terminal review; EP-17 exposes the same capability through Studio. No new repository or shared schema required initially. Existing EP numbering and dependencies remain unchanged.
+After secure provider configuration, structured model output and bounded usage controls are validated, implement the optional generic prompt enhancement use case in a separate scoped Agent PR before real Director planning acceptance. Preserve original intent and input; support OFF (initial default), REVIEW (approve/edit/reject) and opt-in AUTO. Reuse model ports and deterministic authorization; enhancement cannot grant permissions or execute tools. Require bypass, ambiguity, multilingual intent, injection, budget, cancellation, failure and replay fixtures, plus comparative quality/latency/cost evidence. No paid calls without separate approval. See the [Agent canonical roadmap](https://github.com/universal-ai-film/universal-ai-film-agent/blob/main/docs/ROADMAP.md). EP-13 adds interactive terminal review; EP-17 exposes the same capability through Studio. No new repository or shared schema required initially. Existing EP numbering remains unchanged; only the Studio-dependent release gates are split as described below.
+
+### Standalone release sequencing — EP-17 and EP-19 split gates
+
+Retain every existing work package and acceptance objective. EP-17A and EP-19A are sub-gates, not replacements or renumbering:
+
+- EP-17A (Agent V0.9): versioned API/events, read-only first, standalone CLI/TUI and consumer fixtures for approvals, progress, asset review, recorded footage and human-task completion. No Studio implementation dependency.
+- EP-19A (Agent V1.0): standalone installation, security, recovery, cost, portability and independent AI/live-action/hybrid acceptance within documented supported scope. Use CLI/TUI and fixtures; no EP-15, EP-18 or Studio release prerequisite. Separate owner release GO.
+- EP-17B (after Agent V1.0 and Studio readiness): actual Studio integration using the accepted interfaces; read-only first, then production UI and human review. EP-18 follows this integration.
+- EP-19B: retain integrated acceptance and separate stable release decisions after EP-18. Studio S0–S6 and independent research may proceed earlier under existing approval rules.
+
+Default delivery order for this portion: EP-17A → EP-19A → EP-17B → EP-18 → EP-19B. EP-14–16 retain their existing independent scope and applicable dependencies. No current V0.6 scope change.
+
+### Post-V1.0 future work queue (proposed sequencing)
+
+After standalone acceptance, scope separate reviewed work packages for Studio integration when ready; intelligent long-term memory; model routing; creative branching; multimodal quality intelligence; budget and production strategy optimization; Skill Creator; adaptive autonomy; and evidence-driven learning with human-approved changes. V2.0 adaptive multi-agent research and V2.x collaboration/distributed execution are evidence- and demand-gated. Exact minor versions and ordering remain open except that actual Studio integration follows Agent V1.0. Use the Agent canonical roadmap for detailed boundaries and acceptance; do not authorize implementation from this queue alone.
 
 ## First coding-agent handoff (copy into Codex)
 
@@ -50,4 +65,4 @@ Initially EP-01 is READY FOR REVIEW; all other items are PLANNED or dependent on
 
 ## Product gates
 
-First usable local Agent (EP-05); first real Director run (EP-11); first playable AI short film (EP-13); live-action copilot (EP-16/17); hybrid film (EP-18); integrated stable acceptance (EP-19). Use robot-and-flower, The Last Light and rights-cleared live-action/hybrid fixtures. Benchmark installation, recovery, locked asset preservation, budget, portability and independent quality. No claim of competitor superiority without measured evidence.
+First usable local Agent (EP-05); first real Director run (EP-11); first playable AI short film (EP-13); live-action copilot (EP-16/17A); standalone Agent stable acceptance (EP-19A, including supported hybrid workflows); Studio integration (EP-17B); integrated hybrid film (EP-18); integrated stable acceptance (EP-19B). Use robot-and-flower, The Last Light and rights-cleared live-action/hybrid fixtures. Benchmark installation, recovery, locked asset preservation, budget, portability and independent quality. No claim of competitor superiority without measured evidence.
