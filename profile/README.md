@@ -73,6 +73,7 @@ One ordered development roadmap across all four projects. Each step corresponds 
 | EP-08 | Contracts | 1.0.0 distribution verification and production-profile RFC | Planned |
 | EP-09 | Contracts | Implement approved minimal profile schemas and consumer fixtures | Planned |
 | EP-10 | Director | V3 production-profile planning and portable handoff | Planned |
+| EP-11.0 | Agent | Spring AI infrastructure review and approved simplification before live LLMs | Planned |
 | EP-11 | Agent | 0.7 live LLM, controlled tools and optional Prompt Intelligence | Planned |
 | EP-12 | Contracts | Portable project, asset lineage and task/event interoperability RFC and minimal schemas | Planned |
 | EP-13 | Agent | 0.8 deterministic dependency execution, human wait/resume, media adapters, budgets and TUI | Planned |
