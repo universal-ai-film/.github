@@ -18,7 +18,8 @@ Primary lane: Agent 0.6. Secondary lane: Director 2.9 review, then Contracts res
 | EP-08 | Contracts | 1.0.0 distribution verification and production-profile RFC | Verify published artifacts; EP-06 findings | Compatibility fixtures, independent dimensions, shot-level methods, legacy defaults, no speculative version bump |
 | EP-09 | Contracts | Implement approved minimal profile schemas and consumer fixtures | EP-08 approved | Backward compatibility, negative tests, artifact parity and separately approved release |
 | EP-10 | Director | V3 production-profile planning and portable handoff | EP-07, EP-09 | AI/live-action/hybrid planning fixtures, no execution authority duplication |
-| EP-11 | Agent | 0.7 live LLM, controlled tools and optional Prompt Intelligence | EP-05 | Secure BYOK/local endpoint, capability catalogue, structured output, consent and denial tests; prompt enhancement acceptance; approved real Director run |
+| EP-11.0 | Agent | Spring AI infrastructure review and approved simplification | EP-05 | Reviewed decision matrix, regression evidence and owner-approved gate closure before EP-11 |
+| EP-11 | Agent | 0.7 live LLM, controlled tools and optional Prompt Intelligence | EP-05, EP-11.0 | Secure BYOK/local endpoint, capability catalogue, structured output, consent and denial tests; prompt enhancement acceptance; approved real Director run |
 | EP-12 | Contracts | Portable project, asset lineage and task/event interoperability RFC and minimal schemas | EP-09, actual consumer needs | Versioned fixtures, migration, rights and no credentials in exports |
 | EP-13 | Agent | 0.8 deterministic dependency execution, human wait/resume, media adapters, budgets and TUI | EP-11, applicable EP-12 contracts | Mock-first failure/recovery, scoped reruns, explicit spending grants, one approved playable AI short film |
 | EP-14 | Studio | S0 architecture and read-only consumer design | Owner approval; baseline fixtures | Accessible Angular design, dependency boundaries, approved S1 scope |
@@ -29,6 +30,16 @@ Primary lane: Agent 0.6. Secondary lane: Director 2.9 review, then Contracts res
 | EP-19 | All | Independent Agent V1.0 acceptance and integrated stable release decisions (split gates below) | Agent: EP-13, EP-16 applicable handoffs, EP-17 Agent interfaces; integrated: EP-18 | Independent AI/live-action/hybrid tests, portability, security, cost/recovery, supported scope; individual release approvals |
 
 EP-06, EP-08 and EP-14 research can proceed independently of EP-02–05 when approved; do not block Agent 0.6 on new filmmaking schemas. Split multi-repository packages into separate PRs with pinned upstream artifacts. EP-12 is incremental, not a requirement to standardize every future feature upfront.
+
+### EP-11.0 — Spring AI infrastructure review and simplification gate
+
+After EP-05 acceptance and before live-provider implementation in EP-11, perform a scoped architecture review against the latest accepted Agent baseline and official Spring AI documentation, release notes and pinned compatible artifacts. Verify actual API availability, maturity, Java/Spring compatibility, licenses and transitive dependencies; do not assume announced features are stable.
+
+- Inventory custom infrastructure and compare it with stable Spring AI and other maintained libraries: model adapters, structured output, streaming, advisors, sessions/memory, tool callbacks, observability, retry and cancellation integration, and model-facing skills. Record adopt/adapt/retain/defer decisions with evidence and maintenance trade-offs.
+- Keep Spring AI behind hexagonal ports. Preserve AgentRun, deterministic authorization, one-step-per-model-call accounting, budgets, deadlines, cancellation, replay, recovery, verified skill selection, secure storage and provider neutrality. Disable or constrain implicit tool loops and retries that bypass these guarantees.
+- Use offline prototypes and targeted tests before proposing small refactoring PRs. Compare complexity, dependencies, startup/memory and runtime behavior; preserve Windows/Ubuntu, offline packaging, SBOM/legal evidence and existing acceptance. No paid calls without separate approval.
+- Deliver a reviewed decision matrix, ADR where needed, regression evidence and an ordered minimal refactoring plan. Complete approved necessary refactors before live-provider implementation; a justified no-change decision is valid. Defer experimental Spring AI Agent orchestration until stable APIs and measured benefits justify a separate review, normally after V1.0.
+- This is an additive gate, not a new release or permission to rewrite the domain. Preserve existing milestones, EP numbering and standalone V1.0 independence from Studio. Owner approval is required for implementation and gate closure.
 
 ### EP-11 — Prompt Intelligence sub-step
 
