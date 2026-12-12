@@ -10,7 +10,7 @@ An open, local-first, provider-independent ecosystem for AI-generated, live-acti
 | --- | --- | --- |
 | [📐 Universal AI Film Contracts](https://github.com/universal-ai-film/universal-ai-film-contracts) | Canonical wire schemas and portable interoperability artifacts | **v1.0.0** |
 | [🎬 Universal AI Film Director](https://github.com/universal-ai-film/universal-ai-film-director) | Seven standalone filmmaking skills, creative reasoning and creative invariants | **v2.8.0** |
-| [🤖 Universal AI Film Agent](https://github.com/universal-ai-film/universal-ai-film-agent) | Generic execution, authorization, budgets and recovery | **v0.5.0**. Local CLI and packaging work on main is pending v0.6 qualification. |
+| [🤖 Universal AI Film Agent](https://github.com/universal-ai-film/universal-ai-film-agent) | Generic execution, authorization, budgets and recovery | **v0.5.0**. Local CLI and packaging release acceptance remains open. Scoped development continuation and full v1.0.0 qualification follow the execution plan. |
 | [🎞️ Universal AI Film Studio](https://github.com/universal-ai-film/universal-ai-film-studio) | Accessible browser-based project workspace and user interaction | **Design stage** |
 
 Creators can [start with Director](https://github.com/universal-ai-film/universal-ai-film-director#-get-started) using its supported hosts. Agent serves generic workflows independently of Director and Studio. Studio's first scope is independent local project inspection. Private repositories may require access.
