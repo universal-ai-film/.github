@@ -71,7 +71,7 @@ This document defines organization-wide policy. Product architecture documents o
 
 ## Milestones and dependencies
 
-EP-01–EP-05 retain existing work and status evidence. Close exact-candidate EP-05 assurance before EP-11.0 traversal selection. EP-06/07 Director and EP-08/09 Contracts can use released inputs independently. EP-10 consumes qualified profiles. Studio S0 through S6 have their own acceptance. EP-17A and EP-19A cover Agent API design and standalone acceptance. Actual Studio link remains EP-17B after standalone Agent release and Studio readiness. Reserve EP-18 and EP-19B for optional integrated acceptance. The [execution plan](EXECUTION-PLAN.md) owns sequencing and status.
+EP-01–EP-05 retain existing work and status evidence. Follow the scoped EP-05 development continuation gate and AG-03 evidence review before EP-11.0. Require full EP-05 qualification on the exact final candidate before EP-19A release acceptance. EP-06/07 Director and EP-08/09 Contracts can use released inputs independently. EP-10 consumes qualified profiles. Studio S0 through S6 have their own acceptance. EP-17A and EP-19A cover Agent API design and standalone acceptance. Actual Studio link remains EP-17B after standalone Agent release and Studio readiness. Reserve EP-18 and EP-19B for optional integrated acceptance. The [execution plan](EXECUTION-PLAN.md) owns sequencing and status.
 
 ## Gathering results and acceptance
 
