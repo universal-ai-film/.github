@@ -23,7 +23,7 @@ Creators can [start with Director](https://github.com/universal-ai-film/universa
 
 ## Long-term evolution
 
-After standalone Agent V1.0 acceptance, the [post-launch evolution track](https://github.com/universal-ai-film/.github/blob/main/EXECUTION-PLAN.md#track-f--post-v10-evolution-and-adoption) explores model flexibility, creative memory, extensible tools, a portable Production Graph, creative version control, specialist collaboration and community services. All are evidence-gated candidates; existing release trains and local-first open-source commitments remain unchanged.
+The [expanded Agent V1.0 plan](https://github.com/universal-ai-film/universal-ai-film-agent/blob/main/docs/ROADMAP.md#expanded-standalone-v10-implementation-plan) includes unified storage ownership, secure native publication, model flexibility, optional runtime management and project memory. After standalone Agent V1.0 acceptance, the [post-launch evolution track](https://github.com/universal-ai-film/.github/blob/main/EXECUTION-PLAN.md#track-f--post-v10-evolution-and-adoption) explores extensible tools, a portable Production Graph, creative version control, specialist collaboration and community services. All are evidence-gated candidates; existing release trains and local-first open-source commitments remain unchanged.
 
 ## Production profiles
 
