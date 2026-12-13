@@ -119,3 +119,9 @@ Record implementation, acceptance and publication separately in the [execution p
 ## Outstanding evidence
 
 Agent exact-main CI absent at audit. Prior #74 failures had empty steps and unknown cause. Verify authorized Actions status, logs and exact candidate gates. Public rulesets were disabled in the audit; effective private settings remain unverified. EP-11.0 parity, Director packaged validator and filesystem qualification, Studio exact dependency pins, production-profile fixtures and optional API proofs remain open. This document does not establish release readiness or report benchmark results.
+
+## External inference ownership and optional Model Manager
+
+Agent V1.0 integrates with explicitly configured external inference endpoints. Users manage local runtime and model installation; Agent provides configuration, connection diagnostics and actionable setup guidance. No embedded inference engine, bundled weights or mandatory local runtime for hosted-only or scripted users. Preserve EP-19A real-model evidence and separate hosted authorization and security gates.
+
+Optional V1.1 Model Manager is a separate application capability with dedicated management ports, outside ModelPort and run execution authority. Evaluate supported runtime/model discovery, hardware-aware recommendations, guided installation/download/update, named nonsecret profiles, explicit consent, integrity and provenance, licensing, resource limits, cancellation and cleanup. No automatic installation, elevation, paid inference or silent provider switching. External runtimes own inference. Studio may consume qualified interfaces later; no new Contracts or Director prerequisite. This additive direction changes no existing gate or milestone and authorizes no implementation. See [Agent architecture](https://github.com/universal-ai-film/universal-ai-film-agent/blob/main/docs/ARCHITECTURE.md).
