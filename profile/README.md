@@ -21,6 +21,10 @@ Creators can [start with Director](https://github.com/universal-ai-film/universa
 - [Execution plan](https://github.com/universal-ai-film/.github/blob/main/EXECUTION-PLAN.md) for parallel tracks, current priorities, acceptance and release evidence.
 - Product roadmaps for [Contracts](https://github.com/universal-ai-film/universal-ai-film-contracts/blob/main/docs/ROADMAP.md), [Director](https://github.com/universal-ai-film/universal-ai-film-director/blob/main/docs/ROADMAP.md), [Agent](https://github.com/universal-ai-film/universal-ai-film-agent/blob/main/docs/ROADMAP.md) and [Studio](https://github.com/universal-ai-film/universal-ai-film-studio/blob/main/docs/ROADMAP.md).
 
+## Long-term evolution
+
+After standalone Agent V1.0 acceptance, the [post-launch evolution track](https://github.com/universal-ai-film/.github/blob/main/EXECUTION-PLAN.md#track-f--post-v10-evolution-and-adoption) explores model flexibility, creative memory, extensible tools, a portable Production Graph, creative version control, specialist collaboration and community services. All are evidence-gated candidates; existing release trains and local-first open-source commitments remain unchanged.
+
 ## Production profiles
 
 | Mode | Workflow |
