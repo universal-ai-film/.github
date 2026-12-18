@@ -54,6 +54,14 @@ flowchart TD
 
 Project IDs, revisions and provenance are portable evidence. The source project and its user-directed versions own creative decisions. Studio owns projections and local UI persistence. Agent owns security grants, budget ledger, run history, trusted skill catalog and its persistence. Credentials are host-profile secrets. A project import, package signature or model response cannot confer execution authority.
 
+## Agent as the execution engine for Studio
+
+Agent serves terminal users directly and, after standalone V1.0, powers optional Studio execution. Director supplies filmmaking knowledge. Contracts governs shared interchange formats. Studio owns visual planning and review. Agent exposes versioned application interfaces for Studio and future authorized clients. The browser-first planning MVP remains independently usable.
+
+A user can start a run in the terminal and review it in Studio by project ID, revision and run ID. Both clients use one execution authority. Agent enforces permissions, costs, retries and recovery. Studio retains drafts and projections without direct access to Agent storage. A disconnected view cannot authorize work.
+
+Qualify explicit pairing with an existing Agent first. A future desktop distribution may launch a bundled Agent through the same authenticated interface. Only the launcher that owns an instance may manage its lifecycle. Prevent competing workspace owners, preserve external installations and keep inference runtimes separate. No desktop framework or new shared schema is selected here.
+
 ## Implementation approach
 
 This document defines organization-wide policy. Product architecture documents own implementation design, product roadmaps own detailed tasks, and historical ADRs preserve decisions and their evidence. Use dependency constraints in each repository's native tooling. No synchronized release requirement. A breaking wire change needs a distinct version and readers with a tested supported window. Artifact redirects or latest tags cannot replace immutable pins.
